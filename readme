@@ -1,0 +1,77 @@
+E-Commerce Sales Analysis
+
+Exploratory Data Analysis (EDA) on an e-commerce orders dataset using Pandas and Matplotlib/Seaborn, built as part of the QSkill Python Development Internship (July 2026).
+
+📌 Overview
+
+This project loads order-level e-commerce data, cleans and explores it, and generates visualizations (bar charts, scatter plots, and heatmaps) to uncover patterns in orders across states, cities, and time.
+
+📂 Dataset
+
+
+File: List of Orders.csv
+Columns: Order ID, Order Date, CustomerName, State, City
+Rows: ~560 orders
+Source: Kaggle - E-Commerce Data
+
+
+🛠️ Tools & Libraries
+
+
+Python 3
+Pandas
+Matplotlib
+Seaborn
+Google Colab
+
+
+📊 Analysis Performed
+
+
+Data loading and cleaning (date parsing, derived Month/Weekday columns)
+Order counts by State and City
+Average orders per day
+Bar chart — Orders by State
+Bar chart — Top 10 Cities by Orders
+Scatter plot — Orders per day over time
+Heatmap — Orders by State vs Weekday
+
+
+📈 Key Insights
+
+
+(Fill in after running the notebook)
+Example: Maharashtra and Gujarat show the highest order volumes.
+Example: Order activity peaks on specific weekdays, useful for inventory/staffing decisions.
+
+
+🚀 How to Run
+
+
+Clone this repository
+
+
+bash   git clone https://github.com/vaishnaviks650/ecommerce-sales-analysis.git
+
+
+Open analysis.ipynb in Google Colab or Jupyter Notebook
+Upload List of orders.csv when prompted
+Run all cells
+
+
+📁 Project Structure
+
+ecommerce-sales-analysis/
+│
+├── analysis.ipynb        # Main notebook with code and visualizations
+├── List of Orders.csv    # Dataset
+└── README.md             # Project documentation
+
+🙋 Author
+
+vaishnavi ks rao — QSkill Python Development Internship, July 2026
+
+📄 License
+
+This project is for educational purposes as part of an internship task.
+ContentpdfList of Orders.csvcsv
